@@ -1,0 +1,9 @@
+node_modules/
+cypress-suite/cypress/screenshots/
+cypress-suite/cypress/videos/
+cypress-suite/cypress/downloads/
+playwright-suite/playwright-report/
+playwright-suite/test-results/
+playwright-suite/blob-report/
+playwright-suite/playwright/.cache/
+.env
